@@ -20,7 +20,7 @@ format = "[@$hostname]($style)"
 style = "bold green"
 
 [directory]
-format = " [$path]($style)"
+format = " [$path]($style)" 
 style = "bold green"
 truncation_length = 3
 truncate_to_repo = false
